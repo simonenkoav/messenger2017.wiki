@@ -4,7 +4,7 @@
 
     Node (int port);
 
-    void start(string bootstrap);
+    void start(string ip, int port);
 
     void stop();
 
